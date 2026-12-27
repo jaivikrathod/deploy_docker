@@ -15,9 +15,7 @@
 #     depends_on:
 #       - backend
 
-
 services:
-
   frontend:
     build:
       context: ./frontend
@@ -34,6 +32,6 @@ services:
       context: ./backend
       dockerfile: Dockerfile
     container_name: django_backend
-    ports:
-      - "8000:8000"
+    expose:
+      - "8000"
     restart: always
