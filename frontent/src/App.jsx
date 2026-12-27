@@ -11,7 +11,7 @@ export default function App() {
 
   const getstudents = async () => {
     try {
-      const response = await axios.get('http://localhost:8000/api/students/');
+      const response = await axios.get('/api/students/');
       console.log(response.data);
       setStudents(response.data.students);
     } catch (error) {
